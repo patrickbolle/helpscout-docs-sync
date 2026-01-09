@@ -1,0 +1,17 @@
+{
+  "name": "helpscout-docs-sync",
+  "version": "1.0.0",
+  "description": "Sync markdown documentation to HelpScout Docs",
+  "type": "module",
+  "scripts": {
+    "sync": "tsx sync.ts",
+    "sync:dry-run": "tsx sync.ts --dry-run"
+  },
+  "dependencies": {
+    "marked": "^15.0.6"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

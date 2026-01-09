@@ -1,0 +1,10 @@
+node_modules/
+.helpscout-cache.json
+*.log
+
+# Local config (users copy from example)
+helpscout.config.ts
+
+# Environment
+.env
+.env.*
